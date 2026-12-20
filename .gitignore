@@ -1,0 +1,21 @@
+# Build output for west/CMake, also includes build/ inside an app
+build/
+build-*/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets
+*.pem
+*.key
+*.p8
+.env
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
