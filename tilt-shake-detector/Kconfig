@@ -1,0 +1,33 @@
+mainmenu "Tilt and shake detector"
+
+menu "Tilt and shake detector"
+
+config APP_SAMPLE_RATE_HZ
+	int "Accelerometer sample rate (Hz)"
+	default 100
+	help
+	  Output data rate requested from the accelerometer. The polling loop
+	  runs at the same rate.
+
+config APP_TILT_DEBOUNCE_MS
+	int "Time a new orientation must hold before a TILT event (ms)"
+	default 200
+
+config APP_SHAKE_DELTA
+	int "Shake spike threshold (m/s^2)"
+	default 8
+	help
+	  A sample is a shake spike when the sum of the absolute changes on
+	  X, Y and Z since the previous sample is larger than this value.
+
+config APP_SHAKE_SPIKES
+	int "Spikes needed to report a SHAKE"
+	default 3
+
+config APP_SHAKE_WINDOW_MS
+	int "Window for the spikes, and the lockout after a SHAKE (ms)"
+	default 600
+
+endmenu
+
+source "Kconfig.zephyr"
