@@ -48,4 +48,5 @@ picocom -b 115200 /dev/ttyACM0 # only an example, double check the name
 
 | App | Board(s) | Status |
 |-----|----------|--------|
+| [shell-controlled-device](shell-controlled-device/) | FRDM-MCXN236, FRDM-MCXA156 | Working on both boards. USB CDC ACM shell with LED control and board-specific sensor reads. |
 | [tilt-shake-detector](tilt-shake-detector/) | FRDM-MCXN236 | Working on hardware. Tilt and shake events. Not supported on FRDM-MCXA156, which has no accelerometer. |
